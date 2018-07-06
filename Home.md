@@ -2,6 +2,10 @@
 
 ![](https://github.com/ericknilsen/TccInspector/blob/master/docs/Arquitetura_ABNT.png)
 
+
+## Setup (back-end)
+
+
 ## Setup (front-end)
 
 - Instalação
@@ -35,4 +39,3 @@ $ ng serve
 ```
 Acesse o endereço [http://localhost:4200](http://localhost:4200)
 
-## Setup (back-end)
