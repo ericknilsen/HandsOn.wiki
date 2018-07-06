@@ -1,2 +1,6 @@
-![](https://drive.google.com/file/d/1eCe4dJeD7AN1LhfKzyMPwYua8V5FFz5W/view)
+# Arquitetura da solução
+
+![](https://github.com/ericknilsen/TccInspector/blob/master/docs/Arquitetura_ABNT.png)
+
+# Setup
 
