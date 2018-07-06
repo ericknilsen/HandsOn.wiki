@@ -9,7 +9,7 @@ $ python manage.py migrate
 $ python manage.py runserver
 ```
 
-Configure a constante _FILE_PATH_ em _/django/back-end/abnt_api/abnt/constants.py_ para o valor "$PATH/django/back-end/abnt_api"
+Configure a constante _FILE_PATH_ em _/django/back-end/abnt_api/abnt/constants.py_ para o valor "$PATH/django/back-end/abnt_api", onde $PATH é o caminho absoluto da aplicação.
 
 - front-end
 
