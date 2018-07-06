@@ -33,5 +33,5 @@ Crie o arquivo _tcc-inspetor/front-end/web/src/assets/files/credentials.json_ co
 $ cd tcc-inspetor/front-end/web/
 $ ng serve
 ```
-Acesse o endereço ![](http://localhost:4200)
+Acesse o endereço ![http://localhost:4200](http://localhost:4200)
 
