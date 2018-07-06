@@ -4,6 +4,25 @@
 
 ## Setup
 
+- Instalação
+
 ```shell
-$ cd 
+$ git clone https://github.com/ericknilsen/TccInspector
+$ cd tcc-inspetor/front-end/web/
+$ npm install
+```
+
+- Configuração
+
+Crie o arquivo _credentials.json_ com as credenciais de acesso aos serviços da AWS
+
+```shell
+{
+  "bucketName": "BUCKET-NAME",
+  "folder": "BUCKET-FOLDER",
+  "region": "REGION",
+  "accessKeyId": "ACCESS-KEY-ID",
+  "secretAccessKey": "SECRET-ACCESS-KEY",
+  "apiEndPoint": "API-GATEWAY-END-POINT"
+}
 ```
