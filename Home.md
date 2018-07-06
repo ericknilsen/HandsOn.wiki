@@ -18,3 +18,5 @@ $ cd django/front-end/abnt-web/
 $ npm install 
 $ ng serve
 ```
+
+Acesse o endereço [http://localhost:4200](http://localhost:4200)
