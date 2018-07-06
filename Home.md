@@ -16,7 +16,7 @@ $ npm install
 
 Crie o arquivo _tcc-inspetor/front-end/web/src/assets/files/credentials.json_ com as credenciais de acesso aos serviços da AWS:
 
-```shell
+```json
 {
   "bucketName": "BUCKET-NAME",
   "folder": "BUCKET-FOLDER",
@@ -26,3 +26,12 @@ Crie o arquivo _tcc-inspetor/front-end/web/src/assets/files/credentials.json_ co
   "apiEndPoint": "API-GATEWAY-END-POINT"
 }
 ```
+
+- Execução
+
+```shell
+$ cd tcc-inspetor/front-end/web/
+$ ng serve
+```
+Acesse o endereço ![localhost:4200](localhost:4200)
+
