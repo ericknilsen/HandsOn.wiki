@@ -14,7 +14,7 @@ $ npm install
 
 - Configuração
 
-Crie o arquivo _credentials.json_ com as credenciais de acesso aos serviços da AWS
+Crie o arquivo _tcc-inspetor/front-end/web/src/assets/files/credentials.json_ com as credenciais de acesso aos serviços da AWS:
 
 ```shell
 {
